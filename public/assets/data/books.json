@@ -1,0 +1,83 @@
+[
+  {
+    "id": 1,
+    "title": "The Dating Playbook for Men",
+    "author": "Awlad Hossain",
+    "tags": ["Young Adult", "Identity"],
+    "category": "Fiction",
+    "price": 5.00,
+    "image": "https://i.ibb.co.com/6cTZbG9V/kindpng-7318921.png"
+  },
+  {
+    "id": 2,
+    "title": "Why Do You Hate Money?",
+    "author": "Awlad Hossain",
+    "tags": ["Young Adult", "Identity"],
+    "category": "Fiction",
+    "price": 5.00,
+    "image": "https://i.ibb.co.com/6cTZbG9V/kindpng-7318921.png"
+  },
+  {
+    "id": 3,
+    "title": "The Catcher in the Rye",
+    "author": "Awlad Hossain",
+    "tags": ["Young Adult", "Identity"],
+    "category": "Fiction",
+    "price": 5.00,
+    "image": "https://i.ibb.co.com/6cTZbG9V/kindpng-7318921.png"
+  },
+  {
+    "id": 4,
+    "title": "The Scholarship Monthly Planner",
+    "author": "Awlad Hossain",
+    "tags": ["Young Adult", "Identity"],
+    "category": "Fiction",
+    "price": 5.00,
+    "image": "https://i.ibb.co.com/6cTZbG9V/kindpng-7318921.png"
+  },
+  {
+    "id": 5,
+    "title": "Annotated Texas Family Code 2019",
+    "author": "Awlad Hossain",
+    "tags": ["Young Adult", "Identity"],
+    "category": "Fiction",
+    "price": 5.00,
+    "image": "https://i.ibb.co.com/6cTZbG9V/kindpng-7318921.png"
+  },
+  {
+    "id": 6,
+    "title": "Jesus is More",
+    "author": "Awlad Hossain",
+    "tags": ["Young Adult", "Identity"],
+    "category": "Fiction",
+    "price": 5.00,
+    "image": "https://i.ibb.co.com/6cTZbG9V/kindpng-7318921.png"
+  },
+  {
+    "id": 7,
+    "title": "The 10 Laws of Career Goal Setting",
+    "author": "Awlad Hossain",
+    "tags": ["Young Adult", "Identity"],
+    "category": "Fiction",
+    "price": 5.00,
+    "image": "https://i.ibb.co.com/6cTZbG9V/kindpng-7318921.png"
+  },
+  {
+    "id": 8,
+    "title": "Job Search Strategies",
+    "author": "Awlad Hossain",
+    "tags": ["Young Adult", "Identity"],
+    "category": "Fiction",
+    "price": 5.00,
+    "image": "https://i.ibb.co.com/6cTZbG9V/kindpng-7318921.png"
+  },
+  {
+    "id": 9,
+    "title": "Spine of the Dragon",
+    "author": "Awlad Hossain",
+    "tags": ["Young Adult", "Identity"],
+    "category": "Fiction",
+    "price": 5.00,
+    "image": "https://i.ibb.co.com/6cTZbG9V/kindpng-7318921.png"
+  }
+]
