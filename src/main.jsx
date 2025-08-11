@@ -16,9 +16,10 @@ const router = createBrowserRouter([
         element: <Home></Home>,
       },
       {
-        path: "/book/:id",
-        element: <BookDetails></BookDetails>,
-        loader: () => fetch("..assets/data/books.json"),
+        path: "/book/:book_id",
+        element: <BookDetails />,
+        loader: () =>
+          fetch("/assets/data/books.json").then((res) => res.json()),
       },
     ],
   },
